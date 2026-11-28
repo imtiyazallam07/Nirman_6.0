@@ -32,9 +32,6 @@ StreamWise is an intelligent video streaming optimization system designed to del
 - **Styling**: Tailwind CSS
 - **Player**: Shaka Player (HLS streaming and custom ABR hooks)
 
-### Database (Future Integration)
-- **Database Engine**: PostgreSQL
-
 ---
 
 ## System Requirements: FFmpeg & FFprobe
